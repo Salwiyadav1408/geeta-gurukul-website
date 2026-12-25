@@ -28,6 +28,7 @@ const connectDB = require("./config/db");
 const { verifyEmailConnection } = require("./services/emailService");
 
 const app = express();
+app.set("trust proxy", 1);
 
 // Trust proxy only when deployed behind a trusted reverse proxy.
 // Configure appropriately with your hosting provider before deployment.
@@ -154,6 +155,14 @@ for (const [name, path] of routes) {
 // Serve the React production build
 const frontendPath = path.join(__dirname, "..", "dist");
 
+app.get("/api/health", (req, res) => {
+    res.status(200).json({
+        success: true,
+        message: "Geeta Gurukul Backend is running successfully!",
+        status: "Healthy"
+    });
+});
+
 app.use(express.static(frontendPath));
 
 // React fallback for frontend routes
@@ -167,13 +176,7 @@ app.get("/{*splat}", (req, res, next) => {
     });
 });
 
-app.get("/api/health", (req, res) => {
-    res.status(200).json({
-        success: true,
-        message: "Geeta Gurukul Backend is running successfully!",
-        status: "Healthy"
-    });
-});
+
 
 // Server
 const PORT = process.env.PORT || 5000;
