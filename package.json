@@ -10,8 +10,13 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "axios": "^1.22.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
     "framer-motion": "^12.38.0",
     "lucide-react": "^1.11.0",
+    "mongoose": "^9.13.6",
     "react": "^19.2.5",
     "react-dom": "^19.2.5"
   },
@@ -24,6 +29,20 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.2",
     "globals": "^17.5.0",
+    "nodemon": "^3.1.14",
     "vite": "^8.0.10"
-  }
+  },
+  "description": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.",
+  "main": "eslint.config.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Salwiyadav1408/geeta-gurukul-website.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Salwiyadav1408/geeta-gurukul-website/issues"
+  },
+  "homepage": "https://github.com/Salwiyadav1408/geeta-gurukul-website#readme"
 }

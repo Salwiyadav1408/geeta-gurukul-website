@@ -1,182 +1,224 @@
+
 function About({ setPage }) {
-  return (
-    <section className="about-page">
+    return (
+        <section className="about-page">
 
-      {/* Heading */}
-      <h1>गीता गुरुकुल</h1>
+            {/* HEADING */}
+            <h1>गीता गुरुकुल</h1>
 
-      <p className="about-intro">
-        गीता गुरुकुल एक ऐसा प्लेटफॉर्म है जहाँ आध्यात्मिक ज्ञान और
-        ऑनलाइन कमाई का प्रैक्टिकल सिस्टम एक साथ सिखाया जाता है।
-        हमारा उद्देश्य केवल पैसा कमाना नहीं, बल्कि जीवन को सही दिशा देना
-        और लोगों को आत्मनिर्भर बनाना है।
-      </p>
+            <p className="about-intro">
+                गीता गुरुकुल एक ऐसा ऑनलाइन शिक्षण मंच है, जहां
+                श्रीमद्भगवद्गीता के आध्यात्मिक ज्ञान को व्यक्तित्व विकास,
+                जीवन कौशल और व्यावहारिक व्यावसायिक शिक्षा के साथ जोड़ा जाता है।
+                हमारा उद्देश्य लोगों को जीवन में सही दिशा, आत्मविश्वास और
+                आत्मनिर्भर बनने की दिशा में आगे बढ़ने के लिए प्रेरित करना है।
+            </p>
 
-      {/* Mission */}
-      <div className="about-section">
-        <h2>🌟 हमारा उद्देश्य (Mission)</h2>
-        <p>
-          हम लोगों को गीता के ज्ञान के माध्यम से जीवन में clarity,
-          confidence और purpose देना चाहते हैं, साथ ही एक ऐसा सिस्टम
-          प्रदान करते हैं जिससे वे घर बैठे income generate कर सकें।
-        </p>
-      </div>
+            {/* MISSION */}
+            <div className="about-section">
+                <h2>🌟 हमारा उद्देश्य</h2>
+                <p>
+                    हमारा उद्देश्य श्रीमद्भगवद्गीता की शिक्षाओं के माध्यम से
+                    लोगों को जीवन की चुनौतियों को समझने, सही निर्णय लेने,
+                    आत्मविश्वास बढ़ाने और अपने जीवन का उद्देश्य पहचानने में
+                    सहयोग करना है।
+                </p>
+                <p>
+                    इसके साथ ही प्रतिभागियों को व्यक्तित्व विकास और
+                    व्यावसायिक कौशल से जुड़ी व्यावहारिक जानकारी प्रदान करना
+                    भी हमारी प्राथमिकता है।
+                </p>
+            </div>
 
-      {/* Vision */}
-      <div className="about-section">
-        <h2>💡 हमारी सोच (Vision)</h2>
-        <p>
-          आज के समय में बहुत से लोग मेहनत करने के बावजूद आर्थिक रूप से
-          struggle कर रहे हैं। हमारा vision है कि हर व्यक्ति financially
-          independent बने और जीवन में संतुलन बनाए।
-        </p>
-      </div>
+            {/* VISION */}
+            <div className="about-section">
+                <h2>💡 हमारी सोच</h2>
+                <p>
+                    हम एक ऐसे समाज की कल्पना करते हैं जहां हर व्यक्ति को
+                    सीखने, अपने कौशल विकसित करने और जीवन में आगे बढ़ने
+                    के अवसर मिलें।
+                </p>
+                <p>
+                    हमारा विश्वास है कि सही ज्ञान, सकारात्मक सोच,
+                    अनुशासन और निरंतर प्रयास से व्यक्ति अपने जीवन में
+                    बेहतर बदलाव ला सकता है।
+                </p>
+            </div>
 
-      {/* Pain Points */}
-      <div className="about-section">
-        <h2>🟡 समस्या (Pain Point)</h2>
-        <ul>
-          <li>कम इनकम से परेशान हैं?</li>
-          <li>नौकरी में फंसे हुए महसूस करते हैं?</li>
-          <li>जीवन में दिशा और उद्देश्य नहीं मिल रहा?</li>
-          <li>मेहनत के बाद भी पैसा नहीं बढ़ रहा?</li>
-        </ul>
-        <p>👉 अगर हाँ, तो आप अकेले नहीं हैं...</p>
-      </div>
+            {/* CHALLENGES */}
+            <div className="about-section">
+                <h2>🟡 जीवन की चुनौतियां</h2>
+                <ul>
+                    <li>क्या आप जीवन में सही दिशा और उद्देश्य तलाश रहे हैं?</li>
+                    <li>क्या आप अपने आत्मविश्वास और व्यक्तित्व को बेहतर बनाना चाहते हैं?</li>
+                    <li>क्या आप नए कौशल सीखकर अपने अवसर बढ़ाना चाहते हैं?</li>
+                    <li>क्या आप अपने काम और व्यक्तिगत जीवन में संतुलन चाहते हैं?</li>
+                    <li>क्या आप आर्थिक रूप से आत्मनिर्भर बनने की दिशा में प्रयास करना चाहते हैं?</li>
+                </ul>
+                <p>
+                    👉 यदि इनमें से कोई बात आपके मन से जुड़ती है,
+                    तो सीखने की एक नई शुरुआत कीजिए।
+                </p>
+            </div>
 
-      {/* Solution */}
-      <div className="about-section">
-        <h2>🟢 समाधान (Solution)</h2>
-        <ul>
-          <li>✅ गीता का गहरा ज्ञान (जीवन को सही दिशा देने के लिए)</li>
-          <li>✅ ऑनलाइन कमाई का प्रैक्टिकल सिस्टम</li>
-          <li>✅ मेंटरशिप और लगातार सपोर्ट</li>
-          <li>✅ घर बैठे काम करने का मौका</li>
-        </ul>
-      </div>
+            {/* SOLUTION */}
+            <div className="about-section">
+                <h2>🟢 Geeta Gurukul में क्या सीखेंगे?</h2>
+                <ul>
+                    <li>✅ श्रीमद्भगवद्गीता का ज्ञान और जीवन में उसका उपयोग</li>
+                    <li>✅ व्यक्तित्व विकास और आत्मविश्वास बढ़ाने के तरीके</li>
+                    <li>✅ योग, ध्यान और सकारात्मक जीवनशैली</li>
+                    <li>✅ संवाद, नेतृत्व और निर्णय लेने के कौशल</li>
+                    <li>✅ व्यवसाय और डिजिटल कार्यप्रणाली की जानकारी</li>
+                    <li>✅ मार्गदर्शन और सामुदायिक सहयोग</li>
+                </ul>
+            </div>
 
-      {/* Benefits */}
-      <div className="about-section">
-        <h2>🔵 क्या मिलेगा आपको (Benefits)</h2>
-        <ul>
-          <li>✨ रोज सिर्फ 30 मिनट काम</li>
-          <li>✨ 100% ऑनलाइन सिस्टम</li>
-          <li>✨ बिना ज्यादा पढ़ाई के भी कर सकते हैं</li>
-          <li>✨ Step-by-step ट्रेनिंग</li>
-          <li>✨ 6 महीने में ₹50,000+/महीना कमाने की संभावना</li>
-          <li>✨ खुद के साथ-साथ दूसरों की मदद करने का अवसर</li>
-        </ul>
-      </div>
+            {/* BENEFITS */}
+            <div className="about-section">
+                <h2>🔵 Geeta Gurukul से जुड़ने के लाभ</h2>
+                <ul>
+                    <li>✨ घर बैठे ऑनलाइन शिक्षण सत्रों में भाग लेने का अवसर</li>
+                    <li>✨ अनुभवी मार्गदर्शन के साथ सीखने का अवसर</li>
+                    <li>✨ जीवन में अनुशासन और सकारात्मक सोच विकसित करना</li>
+                    <li>✨ नए कौशल और व्यावसायिक जानकारी प्राप्त करना</li>
+                    <li>✨ समान सोच वाले लोगों के साथ जुड़ना और अनुभव साझा करना</li>
+                    <li>✨ स्वयं के विकास के साथ दूसरों के विकास में सहयोग करना</li>
+                </ul>
+            </div>
 
-      {/* How it works */}
-      <div className="about-section">
-        <h2>🟣 कैसे काम करता है (How It Works)</h2>
-        <ol>
-          <li>रजिस्टर करें</li>
-          <li>ट्रेनिंग प्राप्त करें</li>
-          <li>सिस्टम को फॉलो करें</li>
-          <li>लोगों को जोड़ें और इनकम बनाएं</li>
-        </ol>
-      </div>
+            {/* HOW IT WORKS */}
+            <div className="about-section">
+                <h2>🟣 Geeta Gurukul कैसे काम करता है?</h2>
+                <ol>
+                    <li>वेबसाइट पर अपना विद्यार्थी अकाउंट बनाएं।</li>
+                    <li>उपलब्ध ऑनलाइन शिक्षण सत्रों को देखें।</li>
+                    <li>अपनी रुचि के अनुसार सत्र बुक करें।</li>
+                    <li>सशुल्क सत्र के लिए निर्धारित शुल्क का भुगतान करें।</li>
+                    <li>Zoom के माध्यम से सत्र में भाग लें और सीखी हुई बातों को जीवन में अपनाएं।</li>
+                </ol>
+            </div>
 
-      {/* Trust */}
-      <div className="about-section">
-        <h2>🔴 विश्वास (Trust Building)</h2>
-        <ul>
-          <li>👉 सैकड़ों लोग पहले से इस सिस्टम से जुड़ चुके हैं</li>
-          <li>👉 यह एक आसान और proven मॉडल है</li>
-          <li>👉 स्टूडेंट, हाउसवाइफ, जॉब करने वाला – कोई भी कर सकता है</li>
-        </ul>
-      </div>
+            {/* TRUST */}
+            <div className="about-section">
+                <h2>🔴 हमारा दृष्टिकोण</h2>
+                <ul>
+                    <li>👉 ज्ञान और व्यक्तिगत विकास को प्राथमिकता।</li>
+                    <li>👉 सीखने और आगे बढ़ने के लिए निरंतर मार्गदर्शन।</li>
+                    <li>👉 विद्यार्थियों के लिए ऑनलाइन शिक्षण की सुविधा।</li>
+                    <li>👉 शुल्क और सहभागिता की शर्तों में पारदर्शिता।</li>
+                    <li>👉 किसी निश्चित आय या परिणाम की गारंटी नहीं।</li>
+                </ul>
+            </div>
 
-      {/* 🎥 VIDEO SECTION (ADDED HERE) */}
-      <div className="about-section center">
-        <h2>🎥 Live Sessions / Training Videos</h2>
-        <p style={{ color: "#bbb", marginBottom: "15px" }}>
-          हमारे कुछ सेशंस देखें और समझें कैसे यह सिस्टम काम करता है
-        </p>
+            {/* VIDEOS */}
+            <div className="about-section center">
+                <h2>🎥 लाइव सत्र एवं प्रशिक्षण वीडियो</h2>
+                <p style={{ color: "#bbb", marginBottom: "15px" }}>
+                    हमारे परिचयात्मक वीडियो देखें और Geeta Gurukul की
+                    शिक्षण पद्धति को बेहतर ढंग से समझें।
+                </p>
 
-        <div className="video-grid">
+                <div className="video-grid">
 
-          <iframe
-            src="https://www.youtube.com/embed/_K9MHyw-f6o"
-            title="Video 1"
-            frameBorder="0"
-            allowFullScreen
-          ></iframe>
+                    <iframe
+                        src="https://www.youtube.com/embed/_K9MHyw-f6o"
+                        title="Geeta Gurukul परिचयात्मक वीडियो 1"
+                        frameBorder="0"
+                        allowFullScreen
+                    ></iframe>
 
-          <iframe
-            src="https://www.youtube.com/embed/doUR1PuuRG0?si=w_dOwXZ9JmbLGFYJ"
-            title="Video 2"
-            frameBorder="0"
-            allowFullScreen
-          ></iframe>
+                    <iframe
+                        src="https://www.youtube.com/embed/doUR1PuuRG0?si=w_dOwXZ9JmbLGFYJ"
+                        title="Geeta Gurukul प्रशिक्षण वीडियो 2"
+                        frameBorder="0"
+                        allowFullScreen
+                    ></iframe>
 
-          <iframe
-            src="https://www.youtube.com/embed/9w0ud4P8BLM?si=EWn2ivikfcczD2PS"
-            title="Video 3"
-            frameBorder="0"
-            allowFullScreen
-          ></iframe>
+                    <iframe
+                        src="https://www.youtube.com/embed/9w0ud4P8BLM?si=EWn2ivikfcczD2PS"
+                        title="Geeta Gurukul प्रशिक्षण वीडियो 3"
+                        frameBorder="0"
+                        allowFullScreen
+                    ></iframe>
 
-          <iframe
-            src="https://www.youtube.com/embed/M5Z_XdCrjYk?si=Z4wZvr1jzn0zoqG0"
-            title="Video 3"
-            frameBorder="0"
-            allowFullScreen
-          ></iframe>
+                    <iframe
+                        src="https://www.youtube.com/embed/M5Z_XdCrjYk?si=Z4wZvr1jzn0zoqG0"
+                        title="Geeta Gurukul प्रशिक्षण वीडियो 4"
+                        frameBorder="0"
+                        allowFullScreen
+                    ></iframe>
 
+                </div>
+            </div>
 
-        </div>
-      </div>
+            {/* CTA */}
+            <div className="about-section center">
+                <h2>🟠 अपनी सीखने की यात्रा शुरू करें</h2>
+                <p>
+                    ज्ञान प्राप्त करें, स्वयं को विकसित करें और
+                    जीवन में सकारात्मक बदलाव की ओर कदम बढ़ाएं।
+                </p>
 
-      {/* CTA */}
-      <div className="about-section center">
-        <h2>🟠 Call To Action</h2>
-        <p>🔥 अभी जॉइन करें और अपनी जिंदगी बदलें</p>
+                <button
+                    className="btn-orange full"
+                    onClick={() => setPage("register")}
+                >
+                    👉 अभी पंजीकरण करें
+                </button>
+            </div>
 
-        <a
-          href="https://wa.me/919955101373"
-          className="btn-orange full"
-        >
-          👉 अभी रजिस्टर करें
-        </a>
-      </div>
+            {/* FEE INFORMATION */}
+            <div className="about-section">
+                <h2>⚫ शुल्क संबंधी जानकारी</h2>
+                <ul>
+                    <li>अकाउंट बनाना और पंजीकरण करना निःशुल्क है।</li>
+                    <li>प्रत्येक सशुल्क Zoom सत्र का शुल्क अलग होगा।</li>
+                    <li>₹51,000 का सफलता शुल्क केवल तय आय लक्ष्य प्राप्त होने पर, लिखित समझौते की शर्तों के अनुसार देय होगा।</li>
+                </ul>
+                <p>
+                    महत्वपूर्ण: किसी निश्चित आय या परिणाम की गारंटी नहीं दी जाती।
+                    किसी भी भुगतान या समझौते से पहले उसकी सभी शर्तें ध्यानपूर्वक पढ़ें।
+                </p>
+            </div>
 
-      {/* Urgency */}
-      <div className="about-section">
-        <h2>⚫ Urgency (जल्दी करें)</h2>
-        <p>⚠️ Limited Seats Available</p>
-        <p>⚠️ मौका कभी भी खत्म हो सकता है</p>
-      </div>
+            {/* CONTACT */}
+            <div className="about-section">
+                <h2>🟤 हमसे संपर्क करें</h2>
+                <p>📞 मोबाइल: 9955101373</p>
+                <p>
+                    📩 WhatsApp:
+                    {" "}
+                    <a
+                        href="https://wa.me/919955101373"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        हमसे WhatsApp पर बात करें
+                    </a>
+                </p>
+            </div>
 
-      {/* Contact */}
-      <div className="about-section">
-        <h2>🟤 संपर्क</h2>
-        <p>📞 9955101373</p>
-        <p>📩 wa.me/919955101373</p>
-      </div>
+            {/* BONUS */}
+            <div className="about-section">
+                <h2>🔥 सीखने के अतिरिक्त अवसर</h2>
+                <ul>
+                    <li>वीडियो के माध्यम से परिचयात्मक मार्गदर्शन</li>
+                    <li>लाइव मेंटरशिप और मार्गदर्शन</li>
+                    <li>सकारात्मक सोच और व्यक्तित्व विकास से जुड़े सत्र</li>
+                </ul>
+            </div>
 
-      {/* Bonus */}
-      <div className="about-section">
-        <h2>🔥 बोनस</h2>
-        <ul>
-          <li>1–2 मिनट का वीडियो गाइड</li>
-          <li>Live mentorship support</li>
-          <li>Growth mindset training</li>
-        </ul>
-      </div>
+            {/* BACK */}
+            <button
+                className="btn-gold full"
+                onClick={() => setPage("home")}
+            >
+                मुख्य पृष्ठ पर वापस जाएं
+            </button>
 
-      {/* Back */}
-      <button
-        className="btn-gold full"
-        onClick={() => setPage("home")}
-      >
-        Back To Home
-      </button>
-
-    </section>
-  );
+        </section>
+    );
 }
 
 export default About;
