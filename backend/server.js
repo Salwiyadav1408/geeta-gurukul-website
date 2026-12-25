@@ -14,7 +14,10 @@
 const dns = require("node:dns");
 dns.setServers(["8.8.8.8", "1.1.1.1"]);
 
-require("dotenv").config();
+const path = require("node:path");
+require("dotenv").config({
+    path: path.join(__dirname, ".env")
+});
 
 const express = require("express");
 const cors = require("cors");
@@ -30,7 +33,18 @@ const app = express();
 // Configure appropriately with your hosting provider before deployment.
 
 // Security headers
-app.use(helmet());
+app.use(helmet({
+    contentSecurityPolicy: {
+        directives: {
+            scriptSrc: ["'self'", "https://checkout.razorpay.com", "https://*.razorpay.com"],
+            frameSrc: ["'self'", "https://*.razorpay.com"],
+            connectSrc: ["'self'", "https://*.razorpay.com"],
+            imgSrc: ["'self'", "data:", "https:"],
+            styleSrc: ["'self'", "'unsafe-inline'"],
+            fontSrc: ["'self'", "https:", "data:"]
+        }
+    }
+}));
 
 // CORS
 app.use(cors({
@@ -137,8 +151,20 @@ for (const [name, path] of routes) {
 }
 
 // Health check
-app.get("/", (req, res) => {
-    res.send("Welcome to Geeta Gurukul Backend!");
+// Serve the React production build
+const frontendPath = path.join(__dirname, "..", "dist");
+
+app.use(express.static(frontendPath));
+
+// React fallback for frontend routes
+app.get("/{*splat}", (req, res, next) => {
+    if (req.path.startsWith("/api")) {
+        return next();
+    }
+
+    res.sendFile(path.join(frontendPath, "index.html"), (error) => {
+        if (error) next(error);
+    });
 });
 
 app.get("/api/health", (req, res) => {

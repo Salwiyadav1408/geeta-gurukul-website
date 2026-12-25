@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "/api";
 
 export default function RegistrationForm({ setPage }) {
     const [mode, setMode] = useState("register");
